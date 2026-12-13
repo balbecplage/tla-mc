@@ -1,0 +1,39 @@
+java -XX:+UseParallelGC -cp $WORK/tla2tools-1.8.0.jar tlc2.TLC -workers 8 -metadir $WORK/md -config MCLamportMutex.cfg MCLamportMutex.tla
+
+TLC2 Version 2026.12.12.194819 (rev: 3ebc60c)
+Running breadth-first search Model-Checking with fp 88 and seed 9097443161597932565 with 8 workers on 8 cores with 1820MB heap and 64MB offheap memory [pid: 76509] (Mac OS X 26.3.1 aarch64, Oracle Corporation 25.0.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /private/tmp/claude-503/s/871720436953/scratchpad/bench/Examples/specifications/lamport_mutex/MCLamportMutex.tla
+Parsing file /private/tmp/claude-503/s/871720436953/scratchpad/bench/Examples/specifications/lamport_mutex/LamportMutex.tla
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/_TLCTrace.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/Naturals.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/Sequences.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/TLC.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/TLCExt.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/FiniteSets.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-5065800029916073553/Integers.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module LamportMutex
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MCLamportMutex
+Linting of module LamportMutex
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MCLamportMutex
+Starting... (2026-12-12 16:49:59)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-12 16:49:59.
+Progress(36) at 2026-12-12 16:50:02: 1,767,134 states generated (1,767,134 s/min), 511,957 distinct states found (511,957 ds/min), 34,253 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 7.9E-8
+  based on the actual fingerprints:  val = 1.0E-7
+2729079 states generated, 724274 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 61.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 7 and the 95th percentile is 3).
+Finished in 04s at (2026-12-12 16:50:04)

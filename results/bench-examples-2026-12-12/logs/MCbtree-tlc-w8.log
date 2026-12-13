@@ -1,0 +1,45 @@
+java -XX:+UseParallelGC -cp $WORK/tla2tools-1.8.0.jar:$WORK/CommunityModules-deps.jar tlc2.TLC -workers 8 -metadir $WORK/md -config MCbtree.cfg MCbtree.tla
+
+TLC2 Version 2026.12.12.194819 (rev: 3ebc60c)
+Running breadth-first search Model-Checking with fp 25 and seed 5071974065508154756 with 8 workers on 8 cores with 1820MB heap and 64MB offheap memory [pid: 75207] (Mac OS X 26.3.1 aarch64, Oracle Corporation 25.0.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /private/tmp/claude-503/s/871720436953/scratchpad/bench/Examples/specifications/btree/MCbtree.tla
+Parsing file /private/tmp/claude-503/s/871720436953/scratchpad/bench/Examples/specifications/btree/btree.tla
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/_TLCTrace.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/Naturals.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/FiniteSets.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/Sequences.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/Relation.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/CommunityModules-deps.jar!/Relation.tla)
+Parsing file /private/tmp/claude-503/s/871720436953/scratchpad/bench/Examples/specifications/btree/kvstore.tla
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/TLC.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/TLCExt.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /private/var/folders/c2/146zh2lj05g11sn0ts7s_ygr0000gq/T/tlc-16521495134490152839/Integers.tla (jar:file:/private/tmp/claude-503/s/871720436953/scratchpad/bench/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module Relation
+Semantic processing of module kvstore
+Semantic processing of module btree
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MCbtree
+Linting of module Relation
+Linting of module kvstore
+Linting of module btree
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MCbtree
+Starting... (2026-12-12 16:46:38)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-12 16:46:38.
+Progress(23) at 2026-12-12 16:46:41: 827,045 states generated (827,045 s/min), 147,591 distinct states found (147,591 ds/min), 27,098 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 5.0E-8
+  based on the actual fingerprints:  val = 1.3E-8
+2820091 states generated, 374727 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 38.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 28 and the 95th percentile is 1).
+Finished in 07s at (2026-12-12 16:46:45)

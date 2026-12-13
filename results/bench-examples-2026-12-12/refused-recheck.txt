@@ -1,0 +1,61 @@
+FAIL specifications/NanoBlockchain/MCNanoLarge.cfg 0.0s  want success None, got unsupported None tla-mc: Nano.tla: line 31 col 34: expected `\in` (at Op(":"))
+FAIL specifications/SpanningTree/SpanTreeTest5Nodes.cfg 0.0s  want unknown None, got unsupported None tla-mc: Randomization.tla: No such file or directory (os error 2)
+FAIL specifications/TLC/TestMCReachability.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY Live: unsupported temporal formula Bin("=>", Bin("#", Ident("MCReachability!__sub_ViolationStates"), SetEnum([])), Temporal("<>", [Temporal("[]", [And([Bin("#", Ident("counterexample"
+FAIL specifications/bcastFolklore/bcastFolklore.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY UnforgLtl: unsupported temporal formula Bin("=>", Quant(true, [Bound { names: ["i"], tuple: false, set: Ident("Corr") }], Bin("=", App(Ident("pc"), [Ident("i")]), Str("V0"))), Tempora
+FAIL specifications/byzpaxos/BPConProof.cfg 0.0s  want unknown None, got unsupported None tla-mc: cannot enumerate the infinite set Nat
+FAIL specifications/dag-consensus/TLCSailfish2.cfg 0.0s  want success None, got unsupported None tla-mc: cannot enumerate the infinite set Nat
+FAIL specifications/diskpaxos/MC_HDiskSynod.cfg 0.0s  want unknown None, got unsupported None tla-mc: Synod.tla: line 14 col 40: expected `==` (at Ident("Inner"))
+FAIL specifications/ewd998/EWD998.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY TDSpec: unsupported temporal formula Temporal("WF", [Ident("TD!vars"), Ident("TD!DetectTermination")])
+FAIL specifications/ewd998/EWD998ChanID_export.cfg 0.0s  want unknown None, got unsupported None tla-mc: TLCExt.tla: No such file or directory (os error 2)
+FAIL specifications/ewd998/EWD998ChanID_shiviz.cfg 0.0s  want unknown None, got unsupported None tla-mc: TLCExt.tla: No such file or directory (os error 2)
+FAIL specifications/ewd998/SmokeEWD998_SC.cfg 0.0s  want unknown None, got unsupported None tla-mc: unknown operator RandomElement
+FAIL specifications/YoYo/YoYoAllGraphs.cfg 0.0s  want success 26731, got unsupported 0 Error: cannot enumerate the infinite set Seq({1})
+FAIL specifications/dag-consensus/BlockDagTest.cfg 0.0s  want success None, got unsupported None tla-mc: cannot enumerate the infinite set Nat
+FAIL specifications/ewd998/EWD998ChanID.cfg 0.0s  want success 14, got unsupported None tla-mc: PROPERTY EWD998ChanSpec: unsupported temporal formula Temporal("WF", [Ident("EWD998Chan!vars"), Ident("EWD998Chan!System")])
+FAIL specifications/DieHard/MCDieHardest.cfg 0.0s  want safety failure None, got unsupported None tla-mc: unknown operator TLCGet
+FAIL specifications/FiniteMonotonic/MCCRDT.cfg 0.0s  want success 25000, got unsupported None tla-mc: MCCRDT.tla: line 19: unsupported operator \cdot
+FAIL specifications/FiniteMonotonic/MCDistributedReplicatedLog.cfg 0.0s  want liveness failure None, got unsupported None tla-mc: PROPERTY AllExtending: unsupported shape under []
+FAIL specifications/FiniteMonotonic/MCReplicatedLog.cfg 0.0s  want success 1363, got unsupported None tla-mc: MCReplicatedLog.tla: line 22: unsupported operator \cdot
+ok   specifications/KeyValueStore/MCKVsnap.cfg 0.8s
+FAIL specifications/Huang/Huang.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY Safe: unsupported shape under []
+FAIL specifications/MisraReachability/MCParReach.cfg 0.0s  want success 393, got unsupported None tla-mc: PROPERTY Refines: unsupported temporal formula Temporal("WF", [Ident("R!vars"), Ident("R!Next")])
+FAIL specifications/MisraReachability/MCReachabilityTestAllGraphs.cfg 0.0s  want success 0, got unsupported None tla-mc: ReachabilityTest.tla: line 46 col 12: parameterized instances (F(x) == INSTANCE M) are not supported (at Ident("INSTANCE"))
+FAIL specifications/MisraReachability/MCReachabilityTestRandomGraphs.cfg 0.0s  want success 0, got unsupported None tla-mc: ReachabilityTest.tla: line 46 col 12: parameterized instances (F(x) == INSTANCE M) are not supported (at Ident("INSTANCE"))
+FAIL specifications/NanoBlockchain/MCNanoMedium.cfg 0.0s  want success 530587, got unsupported None tla-mc: Nano.tla: line 31 col 34: expected `\in` (at Op(":"))
+FAIL specifications/NanoBlockchain/MCNanoSmall.cfg 0.0s  want success 3003, got unsupported None tla-mc: Nano.tla: line 31 col 34: expected `\in` (at Op(":"))
+FAIL specifications/SDP_Verification/SDP_Attack_New_Solution_Spec/MC.cfg 0.0s  want success 2881, got unsupported None tla-mc: CommunityModules/modules/Bitwise.tla: line 34 col 3: expected `==` (at Op("|"))
+FAIL specifications/SDP_Verification/SDP_Attack_Spec/MC.cfg 0.0s  want safety failure None, got unsupported None tla-mc: CommunityModules/modules/Bitwise.tla: line 34 col 3: expected `==` (at Op("|"))
+FAIL specifications/SpanningTree/SpanTreeTest4Nodes.cfg 0.0s  want success 3984, got unsupported None tla-mc: Randomization.tla: No such file or directory (os error 2)
+FAIL specifications/SpanningTree/SpanTreeRandom.cfg 0.0s  want success None, got unsupported None tla-mc: in Edges: unknown operator RandomElement
+FAIL specifications/SpecifyingSystems/AdvancedExamples/MCInnerSerial.cfg 0.0s  want success None, got unsupported None tla-mc: fairness: unsupported fairness conjunct Bin("=>", Bin("#", Ident("oi"), Ident("oj")), Temporal("WF", [Tuple([Ident("regFile"), Ident("opQ"), Ident("opOrder")]), And([And([Bin("\\in", Ident("oi
+FAIL specifications/SpecifyingSystems/Liveness/LiveHourClock.cfg 0.0s  want success 12, got unsupported None tla-mc: PROPERTY AlwaysTick: unsupported shape under []
+FAIL specifications/SpecifyingSystems/Liveness/MCLiveInternalMemory.cfg 0.0s  want success 4408, got unsupported None tla-mc: PROPERTY Liveness: unsupported temporal formula Temporal("WF", [Ident("vars"), Apply("Do", [Ident("p")])])
+FAIL specifications/SpecifyingSystems/Liveness/MCLiveWriteThroughCache.cfg 0.0s  want success 5196, got unsupported None tla-mc: PROPERTY LM_Inner_LISpec: unsupported temporal formula Or([Temporal("[]", [Temporal("<>", [Not(Or([Apply("LM_Inner_EnabledDo", [Ident("p")]), Apply("LM_Inner_EnabledRsp", [Ident("p")])]))])]),
+FAIL specifications/SpecifyingSystems/RealTime/MCRealTimeHourClock.cfg 0.0s  want liveness failure None, got unsupported None tla-mc: a temporal formula where a value is expected
+FAIL specifications/SpecifyingSystems/TLC/MCAlternatingBit.cfg 0.0s  want success 240, got unsupported None tla-mc: PROPERTY ABCSpec: unsupported temporal formula Temporal("WF", [Ident("cvars"), Ident("CRcvMsg")])
+FAIL specifications/TLC/TestGraphs.cfg 0.0s  want success 2590, got unsupported None tla-mc: unknown operator Constraint
+FAIL specifications/YoYo/MCYoYoPruning.cfg 0.0s  want success 102, got unsupported None tla-mc: cannot enumerate the infinite set Seq({1})
+FAIL specifications/aba-asyn-byz/aba_asyn_byz.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY Unforg_Ltl: unsupported temporal formula Bin("=>", Quant(true, [Bound { names: ["i"], tuple: false, set: Ident("Proc") }], Bin("=", App(Ident("pc"), [Ident("i")]), Str("V0"))), Tempor
+FAIL specifications/allocator/AllocatorImplementation.cfg 0.0s  want success 17701, got unsupported None tla-mc: PROPERTY SchedAllocator: unsupported temporal formula Temporal("WF", [Ident("Sched!vars"), And([Bin("=", App(Ident("unsat"), [Ident("c")]), SetEnum([])), Apply("Sched!Return", [Ident("c"), App
+ok   specifications/TransitiveClosure/TransitiveClosure.cfg 0.8s
+FAIL specifications/YoYo/MCYoYoNoPruning.cfg 0.0s  want success 60, got unsupported None tla-mc: cannot enumerate the infinite set Seq({1})
+FAIL specifications/allocator/AllocatorRefinement.cfg 0.0s  want success 1690, got unsupported None tla-mc: PROPERTY SimpleAllocator: unsupported temporal formula Temporal("WF", [Ident("Simple!vars"), Apply("Simple!Return", [Ident("c"), App(Ident("alloc"), [Ident("c")])])])
+FAIL specifications/bcastByz/bcastByzNoBcast.cfg 0.0s  want success 45, got unsupported None tla-mc: PROPERTY CorrLtl: unsupported temporal formula Bin("=>", Quant(true, [Bound { names: ["i"], tuple: false, set: Ident("Corr") }], Bin("=", App(Ident("pc"), [Ident("i")]), Str("V1"))), Temporal(
+FAIL specifications/chang_roberts/MCChangRoberts.cfg 0.0s  want success 137, got unsupported None tla-mc: PROPERTY Liveness: unsupported temporal formula Bin("=>", Quant(false, [Bound { names: ["n"], tuple: false, set: Ident("Node") }], Bin("=", App(Ident("state"), [Ident("n")]), Str("cand"))), Te
+FAIL specifications/bcastByz/bcastByz.cfg 0.0s  want success 14424, got unsupported None tla-mc: PROPERTY CorrLtl: unsupported temporal formula Bin("=>", Quant(true, [Bound { names: ["i"], tuple: false, set: Ident("Corr") }], Bin("=", App(Ident("pc"), [Ident("i")]), Str("V1"))), Temporal(
+FAIL specifications/braf/BufferedRandomAccessFile.cfg 0.0s  want success 3316, got unsupported None tla-mc: Common.tla: No such file or directory (os error 2)
+FAIL specifications/ewd687a/MCEWD687a.cfg 0.0s  want success None, got unsupported 1 Error: evaluating TreeWithRoot: cannot enumerate the infinite set Seq({Leader})
+FAIL specifications/cf1s-folklore/cf1s_folklore.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY OneStep0_Ltl: unsupported temporal formula Bin("=>", Quant(true, [Bound { names: ["i"], tuple: false, set: Ident("Proc") }], Bin("=", App(Ident("pc"), [Ident("i")]), Str("V0"))), Temp
+FAIL specifications/dag-consensus/TLCSailfish1.cfg 0.0s  want success 109604, got unsupported None tla-mc: cannot enumerate the infinite set Nat
+FAIL specifications/ewd840/EWD840.cfg 0.0s  want success 302, got unsupported None tla-mc: PROPERTY TDSpec: unsupported temporal formula Temporal("WF", [Ident("TD!vars"), Ident("TD!DetectTermination")])
+FAIL specifications/ewd840/EWD840_json.cfg 0.0s  want success 1566, got unsupported None tla-mc: TLCExt.tla: No such file or directory (os error 2)
+FAIL specifications/ewd840/SyncTerminationDetection.cfg 0.0s  want success 129, got unsupported None tla-mc: PROPERTY Quiescence: unsupported shape under []
+ok   specifications/ewd998/EWD998Small.cfg 3.9s
+FAIL specifications/ewd998/AsyncTerminationDetection.cfg 0.0s  want success 4097, got unsupported None tla-mc: PROPERTY Quiescence: unsupported shape under []
+FAIL specifications/ewd998/EWD998Chan.cfg 0.0s  want success None, got unsupported None tla-mc: PROPERTY EWD998Spec: unsupported temporal formula Temporal("WF", [Ident("EWD998!vars"), Ident("EWD998!System")])
+FAIL specifications/ewd998/EWD998ChanTrace.cfg 0.0s  want success None, got unsupported None tla-mc: POSTCONDITION is not supported
+FAIL specifications/tcp/MCtcp.cfg 0.0s  want success 1182, got unsupported None tla-mc: ACTION_CONSTRAINT is not supported
+FAIL specifications/glowingRaccoon/product.cfg 0.0s  want success 305, got unsupported None tla-mc: PROPERTY stagesSpec: unsupported temporal formula Temporal("WF", [Ident("stagesInstance!vars"), Ident("stagesInstance!anneal")])
+FAIL specifications/nbacg_guer01/nbacg_guer01.cfg 0.0s  want success 24922, got unsupported None tla-mc: PROPERTY AbortValidityLtl: unsupported temporal formula Bin("=>", Quant(false, [Bound { names: ["i"], tuple: false, set: Ident("Proc") }], Bin("=", App(Ident("pc"), [Ident("i")]), Str("NO"))),
+FAIL specifications/sums_even/MC_sums_even.cfg 0.0s  want success 0, got unsupported None tla-mc: unknown identifier T1
+3 of 60 as the manifests record; 57 FAILED

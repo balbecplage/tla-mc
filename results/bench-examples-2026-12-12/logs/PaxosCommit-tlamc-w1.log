@@ -1,0 +1,8 @@
+/private/tmp/claude-503/s/871720436953/scratchpad/tla-mc-0.4.2 -lib $WORK/CommunityModules/modules -workers 1 -checkpoint 0 -metadir $WORK/md -config PaxosCommit.cfg PaxosCommit.tla
+
+tla-mc: PaxosCommit (3 variables, 0 symmetry permutations), 1 workers, interp engine; loaded in 0.002s
+progress: depth 16, 4021942 generated, 498108 distinct (0 fingerprint spills), 144451 on queue (0 on disk), 11.7s
+progress: depth 18, 7651394 generated, 845361 distinct (0 fingerprint spills), 178463 on queue (0 on disk), 22.1s
+progress: depth 20, 11669386 generated, 1149701 distinct (0 fingerprint spills), 136593 on queue (0 on disk), 33.6s
+Model checking completed. No error has been found.
+15242979 states generated, 1321761 distinct states found. Depth 28. Checked in 43.440s (30428 distinct/s).

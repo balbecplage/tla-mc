@@ -1,0 +1,5 @@
+/private/tmp/claude-503/s/871720436953/scratchpad/tla-mc-0.4.2 -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config SlushSmall.cfg Slush.tla
+
+tla-mc: Slush (5 variables, 0 symmetry permutations), 8 workers, interp engine; loaded in 0.001s
+Model checking completed. No error has been found.
+1621541 states generated, 274678 distinct states found. Depth 43. Checked in 0.956s (287301 distinct/s).

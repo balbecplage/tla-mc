@@ -1,0 +1,8 @@
+$WORK/gt/CoffeeCan1000Beans/release/tlcgen-coffeecan -lib $WORK/CommunityModules/modules -workers 1 -checkpoint 0 -metadir $WORK/md -config CoffeeCan1000Beans.cfg CoffeeCan.tla
+
+tla-mc: CoffeeCan (1 variables, 0 symmetry permutations), 1 workers, generated engine; loaded in 0.001s
+liveness: checking 3 property instances under 1 fairness instances
+liveness: graph of 501500 nodes loaded in 0.2s
+liveness: all properties checked in 0.4s
+Model checking completed. No error has been found.
+2000002 states generated, 501500 distinct states found. Depth 1. Checked in 3.212s (156156 distinct/s).

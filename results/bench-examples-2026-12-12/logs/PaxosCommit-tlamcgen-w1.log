@@ -1,0 +1,7 @@
+$WORK/gt/PaxosCommit/release/tlcgen-paxoscommit -lib $WORK/CommunityModules/modules -workers 1 -checkpoint 0 -metadir $WORK/md -config PaxosCommit.cfg PaxosCommit.tla
+
+tla-mc: PaxosCommit (3 variables, 0 symmetry permutations), 1 workers, generated engine; loaded in 0.001s
+progress: depth 17, 5695819 generated, 666898 distinct (0 fingerprint spills), 168790 on queue (0 on disk), 10.3s
+progress: depth 20, 11669386 generated, 1149701 distinct (0 fingerprint spills), 136593 on queue (0 on disk), 21.5s
+Model checking completed. No error has been found.
+15242979 states generated, 1321761 distinct states found. Depth 28. Checked in 27.970s (47257 distinct/s).
