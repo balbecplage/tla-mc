@@ -1,0 +1,45 @@
+java -XX:+UseParallelGC -cp $WORK/tla2tools-1.8.0.jar:$WORK/CommunityModules-deps.jar tlc2.TLC -workers 1 -metadir $WORK/md -config MCbtree.cfg MCbtree.tla
+
+TLC2 Version 2026.12.12.194819 (rev: 3ebc60c)
+Running breadth-first search Model-Checking with fp 121 and seed 2917047749611825478 with 1 worker on 8 cores with 1820MB heap and 64MB offheap memory [pid: 35551] (Mac OS X 26.3.1 aarch64, Oracle Corporation 25.0.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file $WORK/Examples/specifications/btree/MCbtree.tla
+Parsing file $WORK/Examples/specifications/btree/btree.tla
+Parsing file $TMPDIR/tlc-5337639256423374798/_TLCTrace.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file $TMPDIR/tlc-5337639256423374798/Naturals.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file $TMPDIR/tlc-5337639256423374798/FiniteSets.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file $TMPDIR/tlc-5337639256423374798/Sequences.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file $TMPDIR/tlc-5337639256423374798/Relation.tla (jar:file:$WORK/CommunityModules-deps.jar!/Relation.tla)
+Parsing file $WORK/Examples/specifications/btree/kvstore.tla
+Parsing file $TMPDIR/tlc-5337639256423374798/TLC.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file $TMPDIR/tlc-5337639256423374798/TLCExt.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file $TMPDIR/tlc-5337639256423374798/Integers.tla (jar:file:$WORK/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module Relation
+Semantic processing of module kvstore
+Semantic processing of module btree
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MCbtree
+Linting of module Relation
+Linting of module kvstore
+Linting of module btree
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MCbtree
+Starting... (2026-12-14 08:42:16)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-14 08:42:16.
+Progress(16) at 2026-12-14 08:42:19: 199,423 states generated (199,423 s/min), 46,183 distinct states found (46,183 ds/min), 17,273 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 5.0E-8
+  based on the actual fingerprints:  val = 4.3E-9
+2820091 states generated, 374727 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 38.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 28 and the 95th percentile is 1).
+Finished in 30s at (2026-12-14 08:42:47)

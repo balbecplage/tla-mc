@@ -1,0 +1,9 @@
+$REPO/target/release/tla-mc -lib $WORK/CommunityModules/modules -workers 1 -checkpoint 0 -metadir $WORK/md -config CoffeeCan1000Beans.cfg CoffeeCan.tla
+
+tla-mc: CoffeeCan (1 variables, 0 symmetry permutations), 1 workers, interp engine; loaded in 0.002s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+liveness: checking 3 property instances under 1 fairness instances
+liveness: graph of 501500 nodes loaded in 0.2s
+liveness: all properties checked in 0.4s
+Model checking completed. No error has been found.
+2000002 states generated, 501500 distinct states found. Depth 1. Checked in 3.981s (125966 distinct/s).

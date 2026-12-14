@@ -80,25 +80,25 @@ tla-mc -compile -workers 8 -config MCPaxos.cfg MCPaxos.tla
 
 Every model below was checked by both; every distinct-state count matched the
 Examples manifest. One run each, wall time in seconds, on an Apple M1 (4
-performance + 4 efficiency cores, 8 GB); tla-mc 0.4.2, TLC 1.8.0 on Java 25.
+performance + 4 efficiency cores, 8 GB); tla-mc 0.4.3, TLC 1.8.0 on Java 25.
 
 | model | distinct states | TLC, 1 worker | tla-mc compiled, 1 worker | TLC, 8 workers | tla-mc interpreted, 8 | **tla-mc compiled, 8** | vs TLC (8) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| SlushSmall | 274,678 | 6.14 | 1.27 | 2.66 | 0.96 | **0.22** | 12.1× |
-| EWD998PCal | 321,370 | 29.47 | 12.01 | 7.17 | 7.33 | **2.75** | 2.6× |
-| MCbtree | 374,727 | 31.31 | 1.82 | 7.53 | 0.81 | **0.33** | 22.8× |
-| CoffeeCan1000Beans | 501,500 | 38.42 | 3.57 | 24.49 | 2.66 | **2.39** | 10.2× |
-| MCBakery | 655,200 | 7.57 | 3.13 | 5.76 | 4.85 | **2.24** | 2.6× |
-| MCLamportMutex | 724,274 | 11.97 | 4.02 | 4.72 | 2.80 | **0.86** | 5.5× |
-| PaxosCommit | 1,321,761 | 133.17 | 28.33 | 27.35 | 11.11 | **6.99** | 3.9× |
+| SlushSmall | 274,678 | 6.45 | 1.18 | 2.59 | 0.89 | **0.22** | 11.8× |
+| EWD998PCal | 321,370 | 29.19 | 6.51 | 7.41 | 7.36 | **1.37** | 5.4× |
+| MCbtree | 374,727 | 31.02 | 1.78 | 7.93 | 0.77 | **0.31** | 25.6× |
+| CoffeeCan1000Beans | 501,500 | 37.52 | 3.58 | 25.13 | 2.55 | **2.28** | 11.0× |
+| MCBakery | 655,200 | 7.36 | 2.33 | 5.62 | 4.76 | **1.48** | 3.8× |
+| MCLamportMutex | 724,274 | 11.81 | 3.69 | 4.89 | 2.78 | **0.78** | 6.3× |
+| PaxosCommit | 1,321,761 | 134.33 | 19.66 | 27.77 | 9.77 | **4.58** | 6.1× |
 
-- **Geometric mean over TLC: compiled 6.3× at 8 workers, 5.0× at 1; interpreted
-  2.7× and 3.1×.**
-- **The compile step is not in these times**: 20–24 s per model here, cold. For a
+- **Geometric mean over TLC: compiled 8.2× at 8 workers, 6.1× at 1; interpreted
+  2.9× and 3.2×.**
+- **The compile step is not in these times**: 20–23 s per model here, cold. For a
   run TLC finishes in a few seconds, the interpreter is the right tool; for
   anything longer, compile.
 - Details, versions and every log:
-  [`results/bench-examples-2026-12-12/`](results/bench-examples-2026-12-12/SUMMARY.md).
+  [`results/bench-examples-2026-12-14/`](results/bench-examples-2026-12-14/SUMMARY.md).
 
 ### At scale
 
@@ -119,9 +119,15 @@ On an AWS c8g.48xlarge (192 Graviton4 cores), on a 756-million-state model
 - **These runs are from 2026-10-04 to 10-06**, on the code published as 0.1.0.
   They are recorded in flint's `lean/formal/results/2026-10-04-leanp1-gate/`,
   `2026-10-05-ec2/` and `2026-10-06-ec2/`.
-- **Neither model has been run again**, so the table understates 0.4.2: on
-  flint's other lean models at 192 workers, 0.2.0 ran 1.4× faster compiled and
-  0.2.2 another 1.30–1.35× ([`CHANGELOG.md`](CHANGELOG.md)).
+- **On 0.4.3, a model of the same spec with 1,417,691,709 distinct states** ran
+  to completion in **305 s** on an m8g.48xlarge (192 Graviton4 cores, 742 GB),
+  on 2026-12-14: about 4.6 M distinct states a second, its queue kept in memory
+  (`-queue-mem 450000`, 414 GB at the peak). 0.4.2 took 407 s on the same machine
+  ([`results/perf-2026-12-14-192/`](results/perf-2026-12-14-192/SUMMARY.md)).
+- **Neither model of the table has been run again**, so the table understates
+  0.4.3: on flint's other lean models at 192 workers, 0.2.0 ran 1.4× faster
+  compiled and 0.2.2 another 1.30–1.35×, and 0.4.3 runs 19 of flint's gate
+  models 1.17× faster than 0.4.2 ([`CHANGELOG.md`](CHANGELOG.md)).
 
 ### On a cluster
 
@@ -252,11 +258,16 @@ its `bench.py` reruns it.
 
   A change that refuses a model it checked before, or checks one to another
   result, cannot merge.
-- **This release, 0.4.2**, passed that gate. Its one change bounds what a cluster
-  node holds of the states its peers send. On 25 nodes, a model of 606 M distinct
-  states gave one machine's counts three ways: with the default, with one node
-  held to 2 CPUs, and with every frame through the files
-  ([#16](https://github.com/ddalton/tla-mc/pull/16)).
+- **This release, 0.4.3**, passed that gate. The seen set holds what `-fpmem`
+  allows and takes no lock; values keep their hashes and share their domains; on
+  a cluster a node's workers bound the asks they hold unanswered. On 19 of
+  flint's models at 192 workers every count is 0.4.2's and the runs are 1.17×
+  faster (geometric mean); a model of 1.42 billion states takes 305 s for 407 s
+  at the same peak memory
+  ([`results/perf-2026-12-14-192/`](results/perf-2026-12-14-192/SUMMARY.md);
+  [#20](https://github.com/ddalton/tla-mc/pull/20),
+  [#21](https://github.com/ddalton/tla-mc/pull/21),
+  [#22](https://github.com/ddalton/tla-mc/pull/22)).
 
 Earlier releases are in [`CHANGELOG.md`](CHANGELOG.md).
 

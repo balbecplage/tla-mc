@@ -1,0 +1,6 @@
+$WORK/gt/MCbtree/release/tlcgen-mcbtree -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config MCbtree.cfg MCbtree.tla
+
+tla-mc: MCbtree (12 variables, 0 symmetry permutations), 8 workers, generated engine; loaded in 0.001s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+Model checking completed. No error has been found.
+2820091 states generated, 374727 distinct states found. Depth 38. Checked in 0.299s (1251798 distinct/s).

@@ -1,0 +1,6 @@
+$WORK/gt/SlushSmall/release/tlcgen-slush -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config SlushSmall.cfg Slush.tla
+
+tla-mc: Slush (5 variables, 0 symmetry permutations), 8 workers, generated engine; loaded in 0.001s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+Model checking completed. No error has been found.
+1621541 states generated, 274678 distinct states found. Depth 43. Checked in 0.219s (1256898 distinct/s).

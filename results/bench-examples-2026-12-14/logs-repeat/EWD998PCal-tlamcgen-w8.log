@@ -1,0 +1,7 @@
+$WORK/gt/EWD998PCal/release/tlcgen-ewd998pcal -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config EWD998PCal.cfg EWD998PCal.tla
+
+tla-mc: ALIAS Alias ignored: traces are printed without it
+tla-mc: EWD998PCal (4 variables, 0 symmetry permutations), 8 workers, generated engine; loaded in 0.002s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+Model checking completed. No error has been found.
+2609134 states generated, 321370 distinct states found. Depth 47. Checked in 1.495s (215000 distinct/s).

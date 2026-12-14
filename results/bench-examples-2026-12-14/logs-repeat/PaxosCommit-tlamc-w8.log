@@ -1,0 +1,6 @@
+$REPO/target/release/tla-mc -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config PaxosCommit.cfg PaxosCommit.tla
+
+tla-mc: PaxosCommit (3 variables, 0 symmetry permutations), 8 workers, interp engine; loaded in 0.001s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+Model checking completed. No error has been found.
+15242979 states generated, 1321761 distinct states found. Depth 28. Checked in 9.535s (138621 distinct/s).

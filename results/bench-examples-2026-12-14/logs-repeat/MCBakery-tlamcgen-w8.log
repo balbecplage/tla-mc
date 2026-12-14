@@ -1,0 +1,6 @@
+$WORK/gt/MCBakery/release/tlcgen-mcbakery -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config MCBakery.cfg MCBakery.tla
+
+tla-mc: MCBakery (6 variables, 0 symmetry permutations), 8 workers, generated engine; loaded in 0.001s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+Model checking completed. No error has been found.
+3403584 states generated, 655200 distinct states found. Depth 1. Checked in 1.497s (437679 distinct/s).

@@ -5,6 +5,40 @@ each release also passed the pull-request gate ([`gate/`](gate/README.md)): the
 tests, the gate's Examples models (114, and 117 from 0.4.0) and the 343 flint
 entries.
 
+**0.4.3** (2026-12-14): the seen set holds what `-fpmem` allows and takes no
+lock; values keep their hashes and share their domains; on a cluster a node's
+workers bound the asks they hold unanswered
+([#19](https://github.com/ddalton/tla-mc/issues/19),
+[#18](https://github.com/ddalton/tla-mc/issues/18),
+[#20](https://github.com/ddalton/tla-mc/pull/20),
+[#21](https://github.com/ddalton/tla-mc/pull/21),
+[#22](https://github.com/ddalton/tla-mc/pull/22)).
+
+- A seen-set table may have any number of slots. Before, it stopped at the power
+  of two under its share of `-fpmem`: `-fpmem 16000` held 8 GB of fingerprints.
+  A run says at the start how many it holds in memory, and once when it first
+  spills.
+- The seen set takes no lock: a lookup reads, an insert is one compare-and-swap,
+  and the tables grow and spill in rounds the workers share.
+- A function keeps its hash and is built without copying its domain; `r.field`
+  looks first where that place in the spec last found it; a `VIEW`'s record is
+  hashed from its fields. Generated code changes; every count is the same.
+- `-ask-mem` (default 1024 MB): on a cluster, a worker waits for answers once it
+  holds its share of successors their owners have not answered. On 25 nodes
+  whose seen sets had spilled, every checker had grown by 22 to 50 GB at once.
+  Nodes of 0.4.2 and 0.4.3 refuse each other.
+- Compiled, at 192 workers, against 0.4.2: 1.17× on 19 of flint's models
+  (geometric mean, 0.96× to 1.77×), and a model of 1,417,691,709 distinct states
+  in 305 s for 407 s. Peak memory is within 0.5 GB on each of the 19 and the same
+  on the large one
+  ([`results/perf-2026-12-14-192/`](results/perf-2026-12-14-192/SUMMARY.md)).
+- On an M1, the README's seven Examples models, compiled: 1.23× at 1 worker and
+  1.28× at 8 over 0.4.2 (EWD998PCal 2.0×, PaxosCommit and MCBakery 1.5× at 8);
+  interpreted 1.04× and 1.05×
+  ([`results/bench-examples-2026-12-14/`](results/bench-examples-2026-12-14/SUMMARY.md)).
+- One model's peak memory is 0.5 GB over 0.4.2's at 192 workers
+  (LeanRefineProbe, 3.7 → 4.2 GB), which is not explained.
+
 **0.4.2** (2026-12-07): a cluster node bounds what it holds of the states its
 peers send ([#15](https://github.com/ddalton/tla-mc/issues/15),
 [#16](https://github.com/ddalton/tla-mc/pull/16)).

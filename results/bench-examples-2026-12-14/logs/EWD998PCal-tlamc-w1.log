@@ -1,0 +1,9 @@
+$REPO/target/release/tla-mc -lib $WORK/CommunityModules/modules -workers 1 -checkpoint 0 -metadir $WORK/md -config EWD998PCal.cfg EWD998PCal.tla
+
+tla-mc: ALIAS Alias ignored: traces are printed without it
+tla-mc: EWD998PCal (4 variables, 0 symmetry permutations), 1 workers, interp engine; loaded in 0.004s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+progress: depth 18, 1294799 generated, 188251 distinct (0 fingerprint spills), 30269 on queue (0 on disk), 11.4s
+progress: depth 29, 2461237 generated, 306442 distinct (0 fingerprint spills), 2791 on queue (0 on disk), 21.4s
+Model checking completed. No error has been found.
+2609134 states generated, 321370 distinct states found. Depth 47. Checked in 22.638s (14196 distinct/s).

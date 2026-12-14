@@ -9,7 +9,7 @@ run of a model found the same states on every side.
 |---|---|
 | A | `bb430ff`, the code of tla-mc 0.4.2 |
 | M | main `90cb4b0`: 0.4.3's tables (#20) and the lock-free seen set (#21) |
-| P | `4aad2dd`: M and the four commits (`bcb68de`, `6bb4f6d`, `4d0e9b1`, `4aad2dd`) |
+| P | `4aad2dd`: M and the four commits (`bcb68de`, `6bb4f6d`, `4d0e9b1`, `4aad2dd`; on main they are `d5542b8`, `b4b7941`, `49d3e9e`, `d12ec6b`) |
 | F | `bcd1d0e`: P and a fifth commit, a thread's copy of the constants freed when the thread ends (`df59c40`, since dropped) |
 | C1–C4 | M and the first one, two, three, four of the commits |
 | K | P and each worker calling the allocator's forced collect as it ends a level (`run-1-memory/mi_collect-per-worker.diff`) |

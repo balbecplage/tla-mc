@@ -1,0 +1,6 @@
+$REPO/target/release/tla-mc -lib $WORK/CommunityModules/modules -workers 8 -checkpoint 0 -metadir $WORK/md -config MCLamportMutex.cfg MCLamportMutex.tla
+
+tla-mc: MCLamportMutex (5 variables, 0 symmetry permutations), 8 workers, interp engine; loaded in 0.000s
+tla-mc: the seen set holds 100663296 fingerprints in memory (1024 MB of tables), then its shards spill to the metadir
+Model checking completed. No error has been found.
+2729079 states generated, 724274 distinct states found. Depth 61. Checked in 2.799s (258767 distinct/s).
